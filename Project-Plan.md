@@ -8,7 +8,7 @@ From there, they will be entered into Jira as epics (larger features) and storie
 This gives visibility into progress per person and task ownership.
 
 
-Iterations (high-level)
+## Iterations (high-level)
 * Iteration 1: Team Setup and GitHub
 * Iteration 2: Data Storage/UI & Navigation
 * Iteration 3: API Integration
