@@ -38,7 +38,7 @@ CultureQuest is an educational and competitive mobile game that combines the imm
 
 * Wrong answer: –5 points
 
-* Using a hint: –3 points
+* Using a hint: +1 points
 
 Final scores are compared against other players
 
