@@ -5,23 +5,21 @@ CultureQuest is an educational and competitive mobile game that combines the imm
 
 **Prototype**: https://www.figma.com/design/JwdXXM536tv3NMc9ouiwgb/CultureQuest?node-id=0-1&p=f&m=draw
 <br/>
-Prototype flow: 
-
 
 User stories: 
-1. As a user I want to get a hint so that I can make a better guess
-2. As a user I want to be able to type in my guess so that I can play the game.
-3. As a user I want to see my score so that I would know how I have performed
-4. As a user I want to see how many lives I have left, to know how many guesses I can make. 
-5. As a user I want to see the result of my guess so that I would know whether or not I guessed correctly. 
+1. As a user I want to see remaining lives so that I know many attempts I still have. 
+2. As a user I want to request a hint so that I can make a more informed guess.
+3. As a user I want to be able to type in my guess so that I can play the game.
+4. As a user I want to see my score so that I can track my performance across guesses. 
+5. As a user I want to get immediate feedback on my guess so that I know whether I was correct and what happens next. 
 
 
 Acceptance Criteria:
-1. User clicks the hint button and the system provides a relevant hint for the current country.
-2. User types in the input field and submits it.
-3. The current score is always displayed in the top left corner of the screen
-4. The number of remaining lives are displayed in the top left corner of the screen
-5. The system provides feedback on whether the users guess was correct or not.
+1. The system always shows the remaining lives during gameplay
+2. User clicks the hint button and the hint that is shown is tied to the current country. 
+3. The user can enter and submit a guess, the guess is compared against the correct answer case-insesitively. 
+4. The system displays the score at all times during the game. Score updates immediately after a guess or a hint. 
+5. After each submit guess, if incorrect the user sees "correct" and the round ends. If incorrect, the user sees "incorrect", their remaining lives decrement, and game contiones if lives > 0. 
 
 
 ## *Core Features:*
