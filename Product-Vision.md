@@ -1,9 +1,10 @@
 # **Product Vision**
 
-**Overview**
+**Overview**:
 CultureQuest is an educational and competitive mobile game that combines the immersive experience of Google Street View with cultural learning. Players explore real-world locations, use hints to learn about different countries, and compete on a global leaderboard.
 
 **Prototype**: https://www.figma.com/design/JwdXXM536tv3NMc9ouiwgb/CultureQuest?node-id=0-1&p=f&m=draw
+<br/>
 Prototype flow: 
 
 
