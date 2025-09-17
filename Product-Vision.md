@@ -6,6 +6,8 @@ CultureQuest is an educational and competitive mobile game that combines the imm
 **Prototype**: https://www.figma.com/design/JwdXXM536tv3NMc9ouiwgb/CultureQuest?node-id=0-1&p=f&m=draw
 
 User stories: 
+Acceptance criteria to add, given this input what does the system needs to do 
+login - user should be logged in see the homepage, otherwi
 1. As a user I want to get a hint so that I can make a better guess
 2. As a user I want to be able to type in my guess so that I can play the game.
 3. As a user I want to see my score so that I would know how I have performed
