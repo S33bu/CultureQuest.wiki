@@ -49,11 +49,11 @@ Acceptance Criteria:
 
 ### Scoring System
 
-* Correct answer: +3 points
+* Correct answer: +5 points
 
-* Wrong answer: –5 points
+* Wrong answer: –4 points
 
-* Using a hint: +1 points
+* Using a hint: -2 points
 
 Final scores are compared against other players
 
