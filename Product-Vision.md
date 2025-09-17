@@ -4,10 +4,10 @@
 CultureQuest is an educational and competitive mobile game that combines the immersive experience of Google Street View with cultural learning. Players explore real-world locations, use hints to learn about different countries, and compete on a global leaderboard.
 
 **Prototype**: https://www.figma.com/design/JwdXXM536tv3NMc9ouiwgb/CultureQuest?node-id=0-1&p=f&m=draw
+Prototype flow: 
+
 
 User stories: 
-Acceptance criteria to add, given this input what does the system needs to do 
-login - user should be logged in see the homepage, otherwi
 1. As a user I want to get a hint so that I can make a better guess
 2. As a user I want to be able to type in my guess so that I can play the game.
 3. As a user I want to see my score so that I would know how I have performed
@@ -15,6 +15,12 @@ login - user should be logged in see the homepage, otherwi
 5. As a user I want to see the result of my guess so that I would know whether or not I guessed correctly. 
 
 
+Acceptance Criteria:
+1. User clicks the hint button and the system provides a relevant hint for the current country.
+2. User types in the input field and submits it.
+3. The current score is always displayed in the top left corner of the screen
+4. The number of remaining lives are displayed in the top left corner of the screen
+5. The system provides feedback on whether the users guess was correct or not.
 
 
 ## *Core Features:*
