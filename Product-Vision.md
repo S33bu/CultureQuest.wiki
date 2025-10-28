@@ -49,13 +49,18 @@ Acceptance Criteria:
 
 ### Scoring System
 
-* Correct answer: +5 points
+* Correct answer: +4 points
 
-* Wrong answer: –4 points
+* Wrong answer: 0 points
 
-* Using a hint: -2 points
+* Using a 1 hint: +3 points
 
-Final scores are compared against other players
+* Using a 2 hints: +2 points
+
+* Using a 3 hints: +1 points
+
+
+Final scores are compared against other players.
 
 
 ## Unique Value
