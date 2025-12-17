@@ -28,7 +28,7 @@ Acceptance Criteria:
 
 * Home Page: Entry point introducing the game and providing access to Start, About page, User Scores page. 
 
-* Sign In / Log In: (planned) – Allows users to track their individual scores and progress over time.
+* Sign In / Log In: – Allows users to track their individual scores and progress over time.
 
 * User Scores: Displays the player’s best score, played games (numerical), last played date.
 
@@ -65,4 +65,4 @@ Final scores are compared against other players.
 
 
 ## Unique Value
-**CultureQuest** is not just a guessing game — it blends geography and cultural learning into an interactive, time-based experience that encourages players to discover the world and improve their knowledge with every round.
+**CultureQuest** is not just a guessing game - it blends geography and cultural learning into an interactive, time-based experience that encourages players to discover the world and improve their knowledge with every round.
